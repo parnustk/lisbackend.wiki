@@ -16,7 +16,10 @@ Many commits can have one ref number
 
 ## Syncing with repository
 All devs work in master branch. Commit asap You have done some coding/styling/other.  
+
 NB! before push:
 
     git pull --rebase
+    git push
+
 It is quite reasonable to use IDE for git operations. Netbrans or Eclipse or other.
