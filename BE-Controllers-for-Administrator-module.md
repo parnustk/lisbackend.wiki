@@ -5,4 +5,4 @@
 * Kristen - Group,
 * Sander - SubjectRound 
 * Alar - Room
-* Sander Contact lesson
+* Sander ContactLesson
