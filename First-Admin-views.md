@@ -1,11 +1,11 @@
-Administrator FE views
-Vocation - Juhan
-ModuleType - Eleri
-Module - Alar
-GradingType - Arnold
-Subject - Sander
-StudentGroup - Kristen 
-Student(can be in many groups) - Marten
+* Administrator FE views
+* Vocation - Juhan
+* ModuleType - Eleri
+* Module - Alar
+* GradingType - Arnold
+* Subject - Sander
+* StudentGroup - Kristen 
+* Student(can be in many groups) - Marten
 
 Student can be in many groups
 student_id, group_id, status
