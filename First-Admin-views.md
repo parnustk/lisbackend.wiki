@@ -3,7 +3,7 @@
 * ModuleType - Eleri
 * Module - Alar
 * GradingType - Arnold
-* Subject - Sander
+* Subject - Sander https://gomockingbird.com/projects/xxftqxv/4gXVnC
 * StudentGroup - Kristen 
 * Student(can be in many groups) - Marten
 
