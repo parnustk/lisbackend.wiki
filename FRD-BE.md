@@ -1,4 +1,4 @@
-# BE entities' functional requirements
+# BE FR and ACL of entities
 
 ## Absence
 
@@ -9,24 +9,24 @@
 
 ### Administrator
 
-* getList 
-* get
-* create
-* update
-* delete
+* YES getList
+* YES get
+* YES create
+* YES update
+* YES delete
 
 ### Teacher
 
-* getList
-* get
-* create
-* update
-* delete
+* YES getList
+* YES get
+* YES create
+* YES update
+* YES delete
 
 ### Student
 
-* getList
-* get
-* create
-* update
-* delete
+* YES getList
+* YES get
+* YES create
+* YES update
+* YES delete
