@@ -3,11 +3,11 @@
 ## Lõputöö struktuur
 
 ### Sissejuhatus
-Probleemi püstitamine
-Viide koolisüsteemidele, digitaliseerumisele üldiselt(viiteid)
+Probleemi püstitamine. 
+Viide koolisüsteemidele, digitaliseerumisele üldiselt(viiteid).
 
 ### Tehnoloogiate kirjeldus
-Missuguseid tehnoloogiad kasutatakse sarnaste probleemide lahendamiseks. Mida võiks ja mille lausel valida.
+Missuguseid tehnoloogiad kasutatakse sarnaste probleemide lahendamiseks. Mida võiks ja mille alusel valida.
 
 ### Projekt(teostus ise) arendusmetoodika, meeskonna töö
 Agiilne arendus jne. Viited lisadele.
@@ -40,8 +40,3 @@ Kokkuvõte kirjutatakse viimasena, peab olema personaalne. Sissejuhatus võib aj
 * Vähendada klikkide arvu, mis kulub toiminguteks, näiteks õpetaja paneb õpilasele hinde ning mida vähem klikke selleks kulub seda parem.
 
 MEIE PROBLEEM - õpilastele peab saama sisestada tarkvara kaudu hindeid õpetajate poolt ja õpilased ning administraator peavad nägema oma hindeid.
-
-
-
-
-
