@@ -16,7 +16,7 @@ open up terminal:
     cd lis # Inside project root
     git clone https://github.com/parnustk/lisbackend.git .
     curl -sS https://getcomposer.org/installer | php
-    php composer.phar update
+    php composer.phar install
 
 You should have now folder vendor in Your project's root folder.
 Composer update follows composer.json file.
