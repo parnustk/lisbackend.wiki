@@ -155,11 +155,12 @@ Create Entities against database(in current projects root directory):
     
     php vendor/bin/doctrine-module orm:schema-tool:create
 
-in Windows use CMD :
-vendor\bin\doctrine-module.bat orm:schema-tool:create
+in Windows use CMD:
+
+    vendor\bin\doctrine-module.bat orm:schema-tool:create
 
 
-Now installation is complete time for sunning tests:
+Now installation is complete time for running tests:
 
     TODO
 
