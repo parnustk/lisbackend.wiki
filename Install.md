@@ -223,7 +223,7 @@ Test stories will be generated using TSLgenerator.
 #### PHPUnit
 
 https://phpunit.de/getting-started.html  
-Install php unit(Latest phpunit reqs php >= 5.6 so we use older version):
+Install phpunit (Latest phpunit reqs php >= 5.6 so we use older version):
     
     wget https://phar.phpunit.de/phpunit-old.phar
     mv phpunit-old.phar phpunit.phar
